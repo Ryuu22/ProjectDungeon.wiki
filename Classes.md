@@ -1,4 +1,4 @@
-In Afro Dungeon you can choose among 3 different playstyles: Warrior, Mage, and Ranger.
+Afro Dungeon let's you choose among 3 different playstyles: Warrior, Mage, and Ranger.
 
  ## Warrior
  
