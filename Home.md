@@ -1,4 +1,4 @@
-Welcome to the Dungeon!Dungeon!!Dungeon!!! wiki!
+# Welcome to the Afro Dungeon! WIKI!
 
 **Synopsis:**
 --------
