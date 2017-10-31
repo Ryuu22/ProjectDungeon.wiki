@@ -1,5 +1,5 @@
-##Enemies.
+ ## Enemies.
 
-##Items that can be found in the dungeon.
+ ## Items that can be found in the dungeon.
 
-##Bosses
+ ## Bosses
