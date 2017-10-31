@@ -1,6 +1,6 @@
 ## Mechanics
 ### Camera
-Camera View is Top Down. Follows the player keeping him in the center of the camera except when it arrives to the edges of the room, thus stops.
+Camera View is Top Down. Follows the player with a bit of delay keeping him in the center of the camera except when it arrives to the edges of the room, thus stops.
 
 ### Controls
 #### KeyBoard & Mouse:
