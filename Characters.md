@@ -1,0 +1,1 @@
+Characters of the game (villagers and player) with images.
