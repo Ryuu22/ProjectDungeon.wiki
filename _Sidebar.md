@@ -1,6 +1,6 @@
 ### [Home](https://github.com/RyuuSukeChan/ProjectDungeon/wiki)
 ### [Lore](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Lore)
-### [Characters](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Classes)
+### [Characters](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Characters)
 ### [Enemies](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Enemies)
 ### [Mechanics](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Mechanics)
 ### [Abilities](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Abilities)
