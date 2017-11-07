@@ -1,1 +1,1 @@
-Lore of enemies, with images
+Lore of enemies, with images.
