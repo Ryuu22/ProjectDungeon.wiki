@@ -1,1 +1,1 @@
-TODO: EVERYTHING OF THIS PAGE
+How the UI works and the interaction between menus.
