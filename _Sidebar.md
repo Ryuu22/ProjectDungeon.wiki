@@ -1,12 +1,12 @@
 ### [Home](https://github.com/RyuuSukeChan/ProjectDungeon/wiki)
 **The World**
-### [Lore](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Lore)
-### [Characters](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Characters)
-### [Enemies](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Enemies)
+* [Lore](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Lore)
+* [Characters](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Characters)
+* [Enemies](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Enemies)
 **The GamePlay**
-### [Mechanics](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Mechanics)
-### [Clases](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Clases)
-### [Abilities](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Abilities)
+* [Mechanics](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Mechanics)
+* [Clases](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Clases)
+* [Abilities](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Abilities)
 **Miscellanea**
-### [Menus/UI](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Menus)
-### [Developement Team](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/The-Devs)
+* [Menus/UI](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Menus)
+* [Developement Team](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/The-Devs)
