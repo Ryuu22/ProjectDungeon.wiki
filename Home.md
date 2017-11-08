@@ -1,5 +1,7 @@
 # Welcome to the Afro Dungeon! WIKI!
 
+![bannerino](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/ConceptArt/ConceptCharacter01.png?raw=true)
+
 **Synopsis:**
 --------
 You are living a peaceful life with your friends and family in a peaceful village that happens to be next to a Cave.
