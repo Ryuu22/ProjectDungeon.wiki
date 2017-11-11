@@ -10,3 +10,5 @@ An afro-haired demon shows up and tells you that he can offer you power by trans
 Shall you decide... the lives of the villagers, or yourself...
 
 ## MAP - Levels
+
+![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/MapLevels.png)
