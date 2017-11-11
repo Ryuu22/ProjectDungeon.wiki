@@ -1,26 +1,25 @@
+# Slimes
+
+![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/CreaturesInfo/Slimes.png)
+
 # Bats
 
-![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/Bats.png)
+![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/CreaturesInfo/Bats.png)
+
+
+# Worms
+
+![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/CreaturesInfo/Worms.png)
 
 
 # Mollusks
 
-![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/Mollusks.png)
+![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/CreaturesInfo/Mollusks.png)
 
 
 # Rockys
 
-![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/Rockys_01.png)
-![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/Rockys_02.png)
+![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/CreaturesInfo/Rockys.png)
 
-
-# Slimes
-
-![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/Slimes_01.png)
-![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/Slimes_02.png)
-
-# Worms
-
-![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/Worms.png)
 
 
