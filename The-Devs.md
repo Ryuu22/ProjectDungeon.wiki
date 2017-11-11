@@ -9,7 +9,7 @@ Most of his work is animating and making the game look nice enough for you to pl
 
 ### [Daniel Coleto](https://www.artstation.com/krossyx)
 
-![Ryuu](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/DevIcons/DaniSD256.png)
+![Ryuu](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/DevIcons/DaniLogo.png)
 
 Game artist, environment desginer and a really creative mind. Most of monsters were created by him as well as the environment.
 
@@ -17,12 +17,12 @@ Game artist, environment desginer and a really creative mind. Most of monsters w
 
 ### [Fernando Diago](https://github.com/Nisew)
 
-![Ryuu](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/DevIcons/FernandoSD256.png)
+![Ryuu](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/DevIcons/FernandoLogo.png)
 
 Cold blood and steady hands. He makes this game work. Working on the code, level design and player experience.
 
 ### [Daniel Carmona](https://github.com/ryuusukechan)
 
-![Ryuu](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/DevIcons/KarmySD256.png)
+![Ryuu](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/DevIcons/KarmyLogo.png)
 
 Last but not least. Dani the programmer not only codes, also gits and coordinates art and code to make everything work as it should.
