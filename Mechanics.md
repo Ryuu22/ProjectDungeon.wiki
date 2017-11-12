@@ -20,7 +20,13 @@ Camera View is Top Down. Follows the player with a bit of delay keeping him in t
 * Sqaure for Dash
 * Triangle for Inventory
 
-#### XBOX Controller TODO
+#### XBOX Controller
 
+* Left Joystick for player movement
+* Right Joystick for aiming.
+* R1 & L1 for skills.
+* R2 & L2 for attack and interact.
+* X button for Dash
+* Y for Inventory
 
 
