@@ -1,4 +1,4 @@
-You are a villager of Alfronia, the town you always lived in.You a recruit of the sheriff, a man of rectitude, and above all... you hair is amazingly cool!
+You are a villager of Alfronia, the town you always lived in. You a recruit of the sheriff, a man of rectitude, and above all... you hair is amazingly cool!
 
 One day the cave next to the village began to make noise, then a lot of creatures came out and kidnapped all the villagers, leaving you unconscious inside a water well.
 
