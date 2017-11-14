@@ -9,3 +9,7 @@ He is a half-bald man and always seems to be holding all the weight of the world
 ## Samantha
 
 A short woman, slightly overweight with a warm attitude. She always care for his sons and for all the kids in the village, making bread for anyone that needs it.
+
+## Thomas
+
+## Cindy
