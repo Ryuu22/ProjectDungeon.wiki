@@ -16,4 +16,5 @@
 **Miscellanea**
 
 * [Menus/UI](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Menus)
+* [Mock Ups](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Mock-Ups)
 * [Developement Team](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/The-Devs)
