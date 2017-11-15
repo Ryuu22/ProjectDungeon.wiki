@@ -1,6 +1,6 @@
 # Welcome to the Afro Dungeon! WIKI!
 
-![bannerino](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/ConceptArt/ConceptCharacter01.png?raw=true)
+![bannerino](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/Banner01.png?raw=true)
 
 **Synopsis**
 --------
