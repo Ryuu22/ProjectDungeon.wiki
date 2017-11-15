@@ -10,6 +10,12 @@ He is a half-bald man and always seems to be holding all the weight of the world
 
 A short woman, slightly overweight with a warm attitude. She always care for his sons and for all the kids in the village, making bread for anyone that needs it.
 
+There is not much to say about Samantha, she is always at home, mother of 3 cheerful kids and always concerned about them. She doesn't have any free time, she is the earliest bird, always the first person opening up the bakery. 
+
 ## Thomas
 
+Thomas is just a kid, didn't start his adventure yet. A brown-haired kid, brown eyes and too short for his age. He is the second kid of three siblings.
+
 ## Cindy
+
+Cindy is the cutest kid in the village. Always smiling and fooling around makes everyone happy. She likes to prank her older brothers and never gets grounded because her mum thinks she is too cute. Brown hair, twin-tails, brown eyes and pale. Nothing special on her appearance.
