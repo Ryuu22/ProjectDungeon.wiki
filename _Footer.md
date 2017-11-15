@@ -1,4 +1,4 @@
-<table border="1">
+<table align="center">
   <tr>
     <th>
           <img align="center" src="https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/OtherIcons/Mail.png" width=32>
