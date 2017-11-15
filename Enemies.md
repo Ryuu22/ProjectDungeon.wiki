@@ -1,12 +1,23 @@
-![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/CreaturesInfo/Slimes.png)
+![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/ConceptArt/CreatureDesigns/SLIMES.jpg)
 
-![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/CreaturesInfo/Rockys.png)
+![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/ConceptArt/CreatureDesigns/ROCKYS.jpg)
 
-![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/CreaturesInfo/Bats.png)
+![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/ConceptArt/CreatureDesigns/MUSHROOMS.jpg)
 
-![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/CreaturesInfo/Worms.png)
+![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/ConceptArt/CreatureDesigns/PLANTS.jpg)
 
-![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/WikiResources/CreaturesInfo/Mollusks.png)
+![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/ConceptArt/CreatureDesigns/BATS.jpg)
+
+![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/ConceptArt/CreatureDesigns/RATS.jpg)
+
+![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/ConceptArt/CreatureDesigns/WORMS.jpg)
+
+![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/ConceptArt/CreatureDesigns/MOLLUSKS.jpg)
+
+![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/ConceptArt/CreatureDesigns/REINFORCEDS.jpg)
+
+
+
 
 
 
