@@ -3,6 +3,7 @@
 **The World**
 
 * [Lore](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Lore)
+  * [Cave](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Cave)
 * [Characters](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Characters)
 * [Enemies](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Enemies)
 * [Props](https://github.com/RyuuSukeChan/ProjectDungeon/wiki/Props)
