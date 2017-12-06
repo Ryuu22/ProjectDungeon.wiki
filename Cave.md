@@ -1,10 +1,10 @@
-### Level 01
+## Level 01
 
-## Legend
+### Legend
 
 ![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/ArtSources/mapLegend.png)
 
-## Level Design
+### LevelDesign
 
 ![](https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/ArtSources/mapLevel01.png)
 
