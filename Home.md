@@ -8,7 +8,7 @@ The ground breaks behind your feet! Run avoiding and defeating the horrors insid
 
 ## Main features
 
-* 2D graphics with a lot of detail <img align="right" src="https://github.com/RyuuSukeChan/ProjectDungeon/blob/master/Assets/Textures/Enemies/Slime_01.png?raw=true" width=200>
+* 2D graphics with a lot of detail
 * Arcade game, skill and score
 * Scenary full of terror and mystery
 * Customizable loadout for the gameplay
